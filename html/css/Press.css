@@ -1,0 +1,120 @@
+.press-section {
+  padding: 120px 140px;
+  background: #fff;
+  animation: fadeUp 1.2s ease forwards;
+}
+
+.press-header {
+  max-width: 520px;
+  margin-bottom: 90px;
+  font-family: "Helvetica Neue", Arial, sans-serif;
+}
+
+.press-header .tag {
+  font-size: 12px;
+  letter-spacing: 3px;
+  color: #777;
+  display: inline-block;
+  margin-bottom: 18px;
+}
+
+.press-header h2 {
+  font-size: 42px;
+  line-height: 1.2;
+  margin-bottom: 22px;
+}
+
+.press-header p {
+  font-size: 15px;
+  line-height: 1.8;
+  color: #333;
+}
+
+.press-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 80px;
+}
+
+.press-card {
+  transition: transform 0.4s ease, opacity 0.4s ease;
+}
+
+.press-card:hover {
+  transform: translateY(-6px);
+}
+
+.press-logo {
+  font-size: 32px;
+  margin-bottom: 28px;
+}
+
+.instyle {
+  font-family: Georgia, serif;
+}
+
+.chronicles {
+  font-family: "Times New Roman", serif;
+  text-transform: uppercase;
+  font-size: 18px;
+  letter-spacing: 1px;
+}
+
+.punk {
+  font-family: Georgia, serif;
+}
+
+.press-card p {
+  font-size: 15px;
+  line-height: 1.9;
+  color: #222;
+  margin-bottom: 40px;
+}
+
+.press-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.press-footer span {
+  font-size: 14px;
+  color: #666;
+}
+
+.press-footer a {
+  font-size: 14px;
+  color: #000;
+  text-decoration: none;
+  position: relative;
+}
+
+.press-footer a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -4px;
+  width: 0;
+  height: 1px;
+  background: #000;
+  transition: width 0.3s ease;
+}
+
+.press-footer a:hover::after {
+  width: 100%;
+}
+
+@media (max-width: 900px) {
+  .press-section {
+    padding: 70px 24px;
+  }
+
+  .press-grid {
+    grid-template-columns: 1fr;
+    gap: 60px;
+  }
+
+  .press-header h2 {
+    font-size: 32px;
+  }
+}

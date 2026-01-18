@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Login / Signup</title>
+<link rel="stylesheet" href="css/account.css">
+<style>
+
+body {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #f5f5f5;
+    font-family: "Helvetica Neue", Arial, sans-serif;
+}
+
+
+.form {
+    width: 400px;
+    background: #fff;
+    padding: 40px 36px;
+    border-radius: 16px;
+    box-shadow: 0 30px 60px rgba(0, 0, 0, 0.08);
+    transition: all 0.3s ease;
+}
+
+.form h2 {
+    text-align: center;
+    margin-bottom: 30px;
+    font-size: 26px;
+    letter-spacing: 1px;
+}
+
+
+.form input {
+    width: 100%;
+    padding: 14px 12px;
+    margin-bottom: 18px;
+    border: none;
+    border-bottom: 1px solid #ccc;
+    background: transparent;
+    font-size: 15px;
+    outline: none;
+    transition: border-color 0.3s ease;
+}
+
+.form input::placeholder { color: #999; }
+.form input:focus { border-bottom-color: #000; }
+
+.btnn, .social-btn {
+    width: 100%;
+    margin-top: 10px;
+    padding: 14px 0;
+    border: none;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-weight: bold;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+.btnn a { color: #fff; text-decoration: none; display: block; font-size: 14px; }
+.btnn { background: #000; }
+.btnn:hover { opacity: 0.85; transform: translateY(-2px); }
+
+.link {
+    text-align: center;
+    margin-top: 20px;
+    font-size: 14px;
+    color: #444;
+}
+.link a {
+    color: #000;
+    text-decoration: none;
+    font-weight: 600;
+}
+.link a:hover { text-decoration: underline; }
+
+
+.liw { text-align: center; margin: 25px 0 16px; font-size: 13px; letter-spacing: 1px; color: #777; }
+
+.social-btn { border: 1px solid #ddd; background: #fff; font-size: 14px; }
+.social-btn img { width: 20px; height: 20px; }
+.social-btn:hover { background: #f5f5f5; transform: translateY(-2px); }
+
+#googleBtn { color: #4285F4; border-color: #4285F4; }
+#facebookBtn { color: #3b5998; border-color: #3b5998; }
+#instagramBtn { color: #E1306C; border-color: #E1306C; }
+#tiktokBtn { color: #000000; border-color: #000000; }
+
+
+#signupForm { display: none; }
+</style>
+</head>
+<body>
+
+
+<div class="form" id="loginForm">
+    <h2>Login</h2>
+    <input type="email" name="email" placeholder="Email">
+    <input type="password" name="password" placeholder="Password">
+    <button class="btnn"><a href="#">Login</a></button>
+
+    <p class="link">Don't have an account? <a href="#" id="showSignup">Sign up</a> here</p>
+
+    <p class="liw">Or login with</p>
+    <button class="social-btn" id="googleBtn">
+        <img src="images/googlebtn.png"> Google
+    </button>
+    <button class="social-btn" id="facebookBtn">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Facebook_Logo_%282019%29.png"> Facebook
+    </button>
+    <button class="social-btn" id="instagramBtn">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/e/e7/Instagram_logo_2016.svg"> Instagram
+    </button>
+    <button class="social-btn" id="tiktokBtn">
+        <img src="images/tiktokbtn.png"> TikTok
+    </button>
+</div>
+
+<div class="form" id="signupForm">
+    <h2>Sign Up</h2>
+    <input type="text" name="name" placeholder="Full Name">
+    <input type="email" name="email" placeholder="Email">
+    <input type="password" name="password" placeholder="Password">
+    <button class="btnn"><a href="#">Register</a></button>
+
+    <p class="link">Already have an account? <a href="#" id="backToLogin">Login</a> here</p>
+</div>
+
+<script>
+
+    const loginForm = document.getElementById("loginForm");
+    const signupForm = document.getElementById("signupForm");
+
+    document.getElementById("showSignup").addEventListener("click", e => {
+        e.preventDefault();
+        loginForm.style.display = "none";
+        signupForm.style.display = "block";
+    });
+
+    document.getElementById("backToLogin").addEventListener("click", e => {
+        e.preventDefault();
+        signupForm.style.display = "none";
+        loginForm.style.display = "block";
+    });
+
+  
+    
+    document.getElementById("googleBtn").addEventListener("click", () => {
+    window.location.href = "https://www.mywebsite.com/oauth2/google";
+});
+document.getElementById("facebookBtn").addEventListener("click", () => {
+    window.location.href = "https://www.mywebsite.com/oauth2/facebook";
+});
+document.getElementById("instagramBtn").addEventListener("click", () => {
+    window.location.href = "https://www.mywebsite.com/oauth2/instagram";
+});
+document.getElementById("tiktokBtn").addEventListener("click", () => {
+    window.location.href = "https://www.mywebsite.com/oauth2/tiktok";
+});
+</script>
+
+
+</body>
+</html>

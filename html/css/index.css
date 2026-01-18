@@ -1,0 +1,154 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+  background: #ffffff;
+  color: #000;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 28px 56px;
+  border-bottom: 1px solid #e5e5e5;
+}
+
+.header-left {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  position: relative;
+}
+
+.logo {
+  font-size: 26px;
+  font-weight: bold;
+  margin-right: 40px;
+  text-transform: lowercase;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.menu {
+  display: flex;
+  gap: 28px;
+}
+
+.menu a {
+  position: relative;
+  margin-right: 24px;
+  text-decoration: none;
+  font-size: 14px;
+  color: #000;
+}
+
+
+.menu-item  a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -4px;
+  width: 0;
+  height: 2px;
+  background: #000;
+  transition: width 0.3s ease;
+}
+
+.menu-item:hover > a::after {
+  width: 100%;
+}
+
+.mega-menu a::after {
+  display: none;
+}
+
+
+.header-right {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+}
+
+.header-right a {
+  margin-left: 18px;
+  text-decoration: none;
+  font-size: 14px;
+  color: #000;
+}
+
+.filters {
+  padding: 80px 48px 48px;
+  border-bottom: 1px solid #e5e5e5;
+}
+
+.filter-group {
+  margin-bottom: 28px;
+}
+
+.filter-group h4 {
+  font-size: 14px;
+  margin-bottom: 12px;
+}
+
+.filter-items span {
+  margin-right: 18px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.products {
+  padding: 48px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+}
+
+.product {
+  position: relative;
+}
+
+.product img {
+  width: 100%;
+  display: block;
+}
+
+.tag {
+  position: absolute;
+  background: #000;
+  color: #fff;
+  padding: 6px 10px;
+  font-size: 12px;
+}
+
+.name {
+    font-family: ui-monospace;
+}
+.price {
+    padding-bottom: 10px;
+    font-family: ui-monospace;
+    padding-left: 80px;
+}
+
+.nav {
+  display: flex;
+  gap: 18px;
+}
+
+.nav a {
+  text-decoration: none;
+  color: #000;
+  font-size: 15px;
+  font-weight: 500;
+}
+
+.cart-icon svg {
+  width: 34px;
+  height: 34px;
+  display: block;
+}
+
+
